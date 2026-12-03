@@ -67,7 +67,7 @@ html {
 
 body {
   margin: 0;
-  font-family: var(--font-body), system-ui, -apple-system, sans-serif;
+  font-family: var(--font-body), var(--font-kr), var(--font-th), system-ui, -apple-system, sans-serif;
   font-size: 16px;
   line-height: 1.65;
   color: var(--ink-900);
@@ -91,7 +91,7 @@ a:hover {
 }
 
 h1, h2, h3, h4 {
-  font-family: var(--font-display), system-ui, -apple-system, sans-serif;
+  font-family: var(--font-display), var(--font-kr), var(--font-th), system-ui, -apple-system, sans-serif;
   margin: 0;
   line-height: 1.2;
   letter-spacing: -0.01em;
@@ -217,7 +217,8 @@ p {
   border: 2px solid var(--wood-border);
   border-radius: var(--radius-pill);
   padding: 3px;
-  gap: 3px;
+  gap: 2px;
+  flex-shrink: 0;
 }
 
 .lang-btn {
@@ -225,12 +226,13 @@ p {
   border: none;
   background: transparent;
   color: var(--kraft-300);
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-kr), var(--font-th), sans-serif;
   font-weight: 700;
-  font-size: 0.85rem;
-  padding: 5px 12px;
+  font-size: 0.78rem;
+  padding: 5px 8px;
   border-radius: var(--radius-pill);
   cursor: pointer;
+  white-space: nowrap;
   transition: background-color 0.15s ease, color 0.15s ease;
 }
 

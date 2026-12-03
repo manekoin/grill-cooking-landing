@@ -1,38 +1,27 @@
-# Quán Nướng Vỉa Hè (Sidewalk Grill) — Official Next.js Landing & Legal Site
+# Quán Nướng Vỉa Hè (Sidewalk Grill) — Official 5-Language Next.js SEO Landing & Legal Site
 
-Trang giới thiệu chính thức chuẩn SEO xây dựng bằng **Next.js 15 (App Router + TypeScript + Static Export)** mang đúng phong cách đồ hoạ ấm áp của game **Quán Nướng Vỉa Hè** (`com.toanbuiduc.quannuongviahe`), hỗ trợ song ngữ **VI / EN** tức thì cùng đầy đủ trang pháp lý cho **Apple App Store** và **Google Play Console**.
+Trang giới thiệu chính thức chuẩn SEO đa ngôn ngữ xây dựng bằng **Next.js 15 (App Router + TypeScript + Static Export)** hỗ trợ trọn vẹn **5 ngôn ngữ khớp 100% với game** (`Tiếng Việt`, `English`, `한국어`, `ภาษาไทย`, `Tagalog`) với 20 trang tĩnh pre-rendered kèm đầy đủ `hreflang`, `canonical`, `OpenGraph`, `Twitter Card`, `JSON-LD` và `sitemap.xml`.
 
-## Live URLs (GitHub Pages)
+## Live Multi-Language URLs (GitHub Pages)
 
-- **Landing Page:** https://manekoin.github.io/grill-cooking-landing/
-- **Privacy Policy & Data Security:** https://manekoin.github.io/grill-cooking-landing/privacy/
-- **Terms of Service:** https://manekoin.github.io/grill-cooking-landing/terms/
-- **Support & Account Deletion:** https://manekoin.github.io/grill-cooking-landing/support/
-- **Sitemap:** https://manekoin.github.io/grill-cooking-landing/sitemap.xml
+| Language | Landing Page | Privacy & Security | Terms | Support & Deletion |
+|---|---|---|---|---|
+| **Tiếng Việt (`vi-VN`, default)** | https://manekoin.github.io/grill-cooking-landing/ | [/privacy/](https://manekoin.github.io/grill-cooking-landing/privacy/) | [/terms/](https://manekoin.github.io/grill-cooking-landing/terms/) | [/support/](https://manekoin.github.io/grill-cooking-landing/support/) |
+| **English (`en-US`)** | https://manekoin.github.io/grill-cooking-landing/en/ | [/en/privacy/](https://manekoin.github.io/grill-cooking-landing/en/privacy/) | [/en/terms/](https://manekoin.github.io/grill-cooking-landing/en/terms/) | [/en/support/](https://manekoin.github.io/grill-cooking-landing/en/support/) |
+| **한국어 (`ko-KR`)** | https://manekoin.github.io/grill-cooking-landing/ko/ | [/ko/privacy/](https://manekoin.github.io/grill-cooking-landing/ko/privacy/) | [/ko/terms/](https://manekoin.github.io/grill-cooking-landing/ko/terms/) | [/ko/support/](https://manekoin.github.io/grill-cooking-landing/ko/support/) |
+| **ภาษาไทย (`th-TH`)** | https://manekoin.github.io/grill-cooking-landing/th/ | [/th/privacy/](https://manekoin.github.io/grill-cooking-landing/th/privacy/) | [/th/terms/](https://manekoin.github.io/grill-cooking-landing/th/terms/) | [/th/support/](https://manekoin.github.io/grill-cooking-landing/th/support/) |
+| **Tagalog (`fil-PH`)** | https://manekoin.github.io/grill-cooking-landing/tl/ | [/tl/privacy/](https://manekoin.github.io/grill-cooking-landing/tl/privacy/) | [/tl/terms/](https://manekoin.github.io/grill-cooking-landing/tl/terms/) | [/tl/support/](https://manekoin.github.io/grill-cooking-landing/tl/support/) |
+
+- **Sitemap (all 20 localized URLs + hreflang):** https://manekoin.github.io/grill-cooking-landing/sitemap.xml
 - **Robots:** https://manekoin.github.io/grill-cooking-landing/robots.txt
 
-## SEO & Technical Highlights
-
-- **Next.js App Router Metadata API**: `metadataBase`, `title.template`, `canonical`, `OpenGraph` (`1200×630` custom cover), `Twitter Card`, `robots`, `appleWebApp`, `manifest.webmanifest`.
-- **Rich JSON-LD Structured Data**: `WebSite`, `Organization`, `VideoGame`, `BreadcrumbList`, `FAQPage`.
-- **Static Export Ready**: Builds cleanly to `./out` for **GitHub Pages**, **Vercel**, or **Cloudflare Pages**.
-- **Authentic Game Assets**: Official game logos (`VI`/`EN`), 12 localized `16:9` real in-game screenshots (`VI`/`EN`), all 5 transparent `1★–5★` shop rank badges, VIP dishes, and night-market decor sprites.
-
-## Local Development
+## Local Development & Build
 
 ```bash
 npm install
 npm run dev
-# Open http://localhost:3000
-```
 
-## Production Build
-
-```bash
-# For root domain (Vercel / Cloudflare Pages / custom domain):
-npm run build
-
-# For GitHub Pages subpath:
+# Build static export for GitHub Pages:
 NEXT_PUBLIC_BASE_PATH=/grill-cooking-landing \
 NEXT_PUBLIC_SITE_URL=https://manekoin.github.io/grill-cooking-landing \
 npm run build

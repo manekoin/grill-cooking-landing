@@ -1,16 +1,18 @@
 import type { Metadata } from 'next';
 import { LandingClient } from '@/components/LandingClient';
-import { SITE_URL } from '@/lib/site';
+import { buildPageMetadata } from '@/lib/i18n';
+import { buildGameJsonLd } from '@/lib/jsonLd';
 
-export const metadata: Metadata = {
-  title: 'Quán Nướng Vỉa Hè — Game Nấu Nướng & Quản Lý Quán BBQ Đêm Việt Nam',
-  description:
-    'Tự chế thực đơn, ướp nhanh 4 khay inox, nướng than hồng ca bán 3 phút, leo hạng 1★–5★, đua Top Doanh Thu & Kim Cương và thăm quán top trên iOS & Android.',
-  alternates: {
-    canonical: `${SITE_URL}/`,
-  },
-};
+export const metadata: Metadata = buildPageMetadata('vi', 'home');
 
 export default function HomePage() {
-  return <LandingClient />;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(buildGameJsonLd('vi')) }}
+      />
+      <LandingClient lang="vi" />
+    </>
+  );
 }
